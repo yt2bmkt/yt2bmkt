@@ -3,15 +3,19 @@
   <text x="28" y="38" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Commit Languages</text>
   <text x="732" y="38" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Updated 2026-12-07</text>
   <line x1="28" y1="54" x2="732" y2="54" stroke="#30363d" stroke-opacity="0.6" />
-  <path d="M 142.00 97.00 A 82.00 82.00 0 0 1 160.89 258.79 L 153.52 227.65 A 50.00 50.00 0 0 0 142.00 129.00 Z" fill="#CC342D" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
-  <path d="M 160.89 258.79 A 82.00 82.00 0 0 1 69.41 217.14 L 97.74 202.26 A 50.00 50.00 0 0 0 153.52 227.65 Z" fill="#3572A5" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
-  <path d="M 69.41 217.14 A 82.00 82.00 0 0 1 84.75 120.29 L 107.09 143.20 A 50.00 50.00 0 0 0 97.74 202.26 Z" fill="#3178C6" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
-  <path d="M 84.75 120.29 A 82.00 82.00 0 0 1 136.34 97.20 L 138.55 129.12 A 50.00 50.00 0 0 0 107.09 143.20 Z" fill="#EA580C" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
-  <path d="M 136.34 97.20 A 82.00 82.00 0 0 1 140.97 97.01 L 141.37 129.00 A 50.00 50.00 0 0 0 138.55 129.12 Z" fill="#10B981" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
-  <path d="M 140.97 97.01 A 82.00 82.00 0 0 1 141.48 97.00 L 141.69 129.00 A 50.00 50.00 0 0 0 141.37 129.00 Z" fill="#84CC16" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
-  <path d="M 141.48 97.00 A 82.00 82.00 0 0 1 142.00 97.00 L 142.00 129.00 A 50.00 50.00 0 0 0 141.69 129.00 Z" fill="#8B5CF6" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
-  <text x="142.0" y="175.0" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Ruby</text>
-  <text x="142.0" y="195.0" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">46.3%</text>
+  <path d="M 142.00 93.00 A 86.00 86.00 0 0 1 161.81 262.69 L 154.90 233.49 A 56.00 56.00 0 0 0 142.00 123.00 Z" fill="#CC342D" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 161.81 262.69 A 86.00 86.00 0 0 1 65.87 219.00 L 92.43 205.05 A 56.00 56.00 0 0 0 154.90 233.49 Z" fill="#3572A5" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 65.87 219.00 A 86.00 86.00 0 0 1 81.96 117.43 L 102.90 138.91 A 56.00 56.00 0 0 0 92.43 205.05 Z" fill="#3178C6" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 81.96 117.43 A 86.00 86.00 0 0 1 136.06 93.21 L 138.13 123.13 A 56.00 56.00 0 0 0 102.90 138.91 Z" fill="#EA580C" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 136.06 93.21 A 86.00 86.00 0 0 1 140.92 93.01 L 141.30 123.00 A 56.00 56.00 0 0 0 138.13 123.13 Z" fill="#10B981" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 140.92 93.01 A 86.00 86.00 0 0 1 141.46 93.00 L 141.65 123.00 A 56.00 56.00 0 0 0 141.30 123.00 Z" fill="#84CC16" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 141.46 93.00 A 86.00 86.00 0 0 1 142.00 93.00 L 142.00 123.00 A 56.00 56.00 0 0 0 141.65 123.00 Z" fill="#8B5CF6" stroke="#0d1117" stroke-width="1.8" stroke-linejoin="round" />
+  <text x="102.0" y="164.0" text-anchor="start" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Ruby</text>
+  <text x="182.0" y="164.0" text-anchor="end" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">46.3%</text>
+  <text x="102.0" y="183.0" text-anchor="start" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Python</text>
+  <text x="182.0" y="183.0" text-anchor="end" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">21.0%</text>
+  <text x="102.0" y="202.0" text-anchor="start" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">TS / JS</text>
+  <text x="182.0" y="202.0" text-anchor="end" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">20.4%</text>
   <circle cx="271" cy="84.5" r="5" fill="#CC342D" />
   <text x="284" y="89" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Ruby</text>
   <text x="492" y="89" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">46.3%</text>
