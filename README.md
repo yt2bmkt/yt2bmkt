@@ -11,26 +11,9 @@ BtoB 領域を中心に、プロダクトの立ち上げから開発・運営ま
 ## Stats
 
 <!-- LANGUAGES:START -->
-最終更新: 2026-12-07
-
-```mermaid
-pie
-    title コミット言語の割合
-    "Ruby" : 46.3
-    "Python" : 21.0
-    "TypeScript / JavaScript" : 20.4
-    "HTML / ERB etc." : 11.2
-    "SQL" : 0.9
-    "その他" : 0.2
-```
-
-| 言語 | 割合 |  |
-| --- | ---: | --- |
-| Ruby | 46.3% | `██████░░░░░░` |
-| Python | 21.0% | `███░░░░░░░░░` |
-| TypeScript / JavaScript | 20.4% | `██░░░░░░░░░░` |
-| HTML / ERB etc. | 11.2% | `█░░░░░░░░░░░` |
-| SQL | 0.9% | `█░░░░░░░░░░░` |
-| Shell | 0.1% | `█░░░░░░░░░░░` |
-| HCL | 0.1% | `█░░░░░░░░░░░` |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
+  <img alt="Commit Languages" src="./assets/languages-light.svg" />
+</picture>
 <!-- LANGUAGES:END -->
